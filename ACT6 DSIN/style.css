@@ -1,0 +1,140 @@
+/* ---- ESTILOS GENERALES ---- */
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #c898d6;
+    color: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+/* ---- HEADER ---- */
+
+.header {
+    background: #ac4896;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.nav a {
+    margin-left: 25px;
+    font-size: 16px;
+    opacity: 0.85;
+}
+
+.nav a:hover {
+    opacity: 1;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* ---- BANNER ---- */
+
+.banner {
+    height: 280px;
+    background: url("https://via.placeholder.com/1200x400") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 2px 2px 10px #000;
+}
+
+.banner h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+/* ---- PELICULAS ---- */
+
+.peliculas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+.pelicula {
+    background: #1a1a1a;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.pelicula:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);
+}
+
+.pelicula img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.pelicula h3 {
+    margin: 15px 0 5px;
+    font-size: 20px;
+}
+
+.pelicula p {
+    font-size: 15px;
+    opacity: 0.7;
+}
+
+.pelicula button {
+    margin-top: 10px;
+    padding: 12px 18px;
+    border: none;
+    background: #e50914;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.pelicula button:hover {
+    background: #b00610;
+}
+
+/* ---- FOOTER ---- */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* ---- RESPONSIVE MENU ---- */
+
+@media (max-width: 850px) {
+    .nav {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}
